@@ -7,7 +7,7 @@ library(grid)
 conflicts_prefer(dplyr::filter)
 
 # getwd()
-output_folder <- "/../figures/SI"
+output_folder <- "../figures/SI"
 
 
 # Load data efficiently
