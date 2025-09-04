@@ -7,11 +7,11 @@ library(grid)
 conflicts_prefer(dplyr::filter)
 
 # getwd()
-output_folder <- "reports/figures/Revision_1/SI"
+output_folder <- "/../figures/SI"
 
 
 # Load data efficiently
-datafolder <- "npj_COS_git/data"
+datafolder <- "data"
 datapath <- file.path(datafolder, "hyy_COS_30min_2013_2022_merged.csv")
 data_COS <- read.csv(datapath)
 data_COS$date <- as.Date(data_COS$Datetime)
