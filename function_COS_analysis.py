@@ -9,6 +9,7 @@ import matplotlib.colors as mc
 from matplotlib.cm import ScalarMappable
 from matplotlib.markers import MarkerStyle
 import pickle
+import matplotlib.dates as mdates
 
 
 def est_clim_month_diel_mean_25_75th(var_ser,n_mn,year_clim):
