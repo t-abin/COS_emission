@@ -176,7 +176,7 @@ def plot_monthly_diel_plot_clim_year(dfv_new, var_str, year_str, mon_sel, var_la
     ax[legend_pos_str[0],
     legend_pos_str[1]].legend(ncol=4, bbox_to_anchor = [0.30,-0.35])        
 
-    plt.savefig(plot_name,format='eps', bbox_inches='tight', dpi=1200)
+    plt.savefig(plot_name,format='pdf', bbox_inches='tight', dpi=1200)
     plt.show()
 
 def binned_median_correl(x_series,y_series,bin_int):
